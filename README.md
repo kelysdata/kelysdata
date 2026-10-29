@@ -12,6 +12,14 @@ My current focus includes:
 
   ## Featured Projects
 
+  ### ✈️ DFW Flight Delays Dashboard | 2025
+
+  Interactive Power BI dashboard analyzing departure delays, cancellations,, monthly trends, and destinations for flights departing from DFW.
+
+  **Tools:** SQL | Power BI | Power Query | DAX
+
+  [View Project](https://github.com/kelysdata/dfw-flight-delays-2025)
+
   ### 📊 Superstore Sales Dashboard
 
   Interactive Power BI dashboard analyzing sales performance, profitability, customer segments, and regional trends.
@@ -27,11 +35,3 @@ My current focus includes:
   **Tools:** Power BI | Power Query | Excel
   
   [View Project](https://github.com/kelysdata/it-service-desk-dashboard)
-
-  ### 🗄️ SQL Projects
-
-  A collection of SQL exercises and projects focused on querying, filtering, aggregations, joins, and data analysis.
-
-  **Skills:** SQL | Data Analysis | Querying
-
-  [View Projects](https://github.com/kelysdata/sql-projects)
