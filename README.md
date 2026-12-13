@@ -1,37 +1,66 @@
-# Hi, I'm Kelys 👋
+# Hi, I'm Kelys Alvarez Torres 👋
 
-### Data Analytics | Power BI | SQL | Excel
+### Data Analytics | SQL | Power BI | Excel | Python
 
-I'm building my skills in data analytics by creating hands-on projects that transform raw data into clear, actionable insights.
+I'm a Data Analytics student at Western Governors University (WGU) with a professional background in law. I combine analytical thinking, attention to detail, and problem-solving skills to transform raw data into meaningful, actionable insights.
 
-My current focus includes:
-- 📊 Data visualization and dashboard development with Power BI
-- 🗄️ SQL for data analysis and querying
-- 📈 Excel for data analysis
-- 🧹 Data cleaning and transformation with Power Query
+I'm passionate about data analysis, business intelligence, and data-driven decision-making.
 
-  ## Featured Projects
+🌐 **[Explore My Professional Portfolio](https://kelysdata.github.io/)**
 
-  ### ✈️ DFW Flight Delays Dashboard | 2025
+## Technical Skills
 
-  Interactive Power BI dashboard analyzing departure delays, cancellations,, monthly trends, and destinations for flights departing from DFW.
+- **Data Analysis:** SQL, Excel, Python
+- **Databases:** PostgreSQL, SQLite
+- **Data Visualization:** Power BI, DAX
+- **Data Transformation:** Power Query, Data Cleaning
+- **Development Tools:** Git, GitHub, Visual Studio Code
 
-  **Tools:** SQL | Power BI | Power Query | DAX
+## Featured Projects
 
-  [View Project](https://github.com/kelysdata/dfw-flight-delays-2025)
+### ✈️ DFW Flight Delays Dashboard | 2025
 
-  ### 📊 Superstore Sales Dashboard
+Interactive Power BI dashboard analyzing departure delays, cancellations, monthly trends, and destinations for flights departing from DFW.
 
-  Interactive Power BI dashboard analyzing sales performance, profitability, customer segments, and regional trends.
+**Tools:** SQL | Power BI | Power Query | DAX
 
-  **Tools:** Power BI | Power Query | Excel
+[View Project](https://github.com/kelysdata/dfw-flight-delays-2025)
 
-  [View Project](https://github.com/kelysdata/superstore-sales-dashboard)
+### 📊 Superstore Sales Dashboard
 
-  ### 🖥️ IT Service Desk Dashboard
+Interactive Power BI dashboard analyzing sales performance, profitability, customer segments, and regional trends.
 
-  Interactive Power BI dashboard analyzing IT Service desk tickets, resolution times, priorities, departments, and customer satisfaction.
+**Tools:** Power BI | Power Query | Excel
 
-  **Tools:** Power BI | Power Query | Excel
-  
-  [View Project](https://github.com/kelysdata/it-service-desk-dashboard)
+[View Project](https://github.com/kelysdata/superstore-sales-dashboard)
+
+### 🖥️ IT Service Desk Dashboard
+
+Interactive Power BI dashboard analyzing IT service desk tickets, resolution times, priorities, departments, and customer satisfaction.
+
+**Tools:** Power BI | Power Query | Excel
+
+[View Project](https://github.com/kelysdata/it-service-desk-dashboard)
+
+## Education
+
+**Bachelor of Science in Data Analytics**
+
+Western Governors University (WGU) — In Progress
+
+## Professional Interests
+
+- Data Analytics
+- Business Intelligence
+- Data Quality and Management
+- Reporting and Dashboard Development
+- Process Optimization
+
+## Let's Connect
+
+I'm open to entry-level opportunities in data analytics, business intelligence, data quality, and reporting.
+
+- [Professional Portfolio](https://kelysdata.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/kelysalvarez/)
+
+
