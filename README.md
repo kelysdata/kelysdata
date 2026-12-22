@@ -10,13 +10,24 @@ I'm passionate about data analysis, business intelligence, and data-driven decis
 
 ## Technical Skills
 
-- **Data Analysis:** SQL, Excel, Python
+- **Data Analysis:** SQL, Excel, Python, Pandas
 - **Databases:** PostgreSQL, SQLite
-- **Data Visualization:** Power BI, DAX
+- **Data Visualization:** Power BI, DAX, Matplotlib
 - **Data Transformation:** Power Query, Data Cleaning
-- **Development Tools:** Git, GitHub, Visual Studio Code
+- **Development Tools:** Git, GitHub, Visual Studio Code, Jupyter Notebook
+
 
 ## Featured Projects
+
+### 📊 CFPB Consumer Complaints Analysis | 2025
+
+Python-based analysis of 457,367 consumer financial complaints to identify complaint trends, potential compliance risks, and consumer relief outcomes.
+
+**Key Finding:** Debt collection accounted for approximately 62% of complaints in the analyzed dataset.
+
+**Tools:** Python | Pandas | Matplotlib | Jupyter Notebook
+
+[View Project](https://github.com/kelysdata/cfpb-complaints-analysis)
 
 ### ✈️ DFW Flight Delays Dashboard | 2025
 
