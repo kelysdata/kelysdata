@@ -21,11 +21,11 @@ I'm passionate about data analysis, business intelligence, and data-driven decis
 
 ### 📊 CFPB Consumer Complaints Analysis | 2025
 
-Python-based analysis of 457,367 consumer financial complaints to identify complaint trends, potential compliance risks, and consumer relief outcomes.
+End-to-end data analysis of 457,367 consumer financial complaints using Python and a two-page interactive Power BI dashboard to evaluate complaint trends, company performance, and consumer relief outcomes.
 
-**Key Finding:** Debt collection accounted for approximately 62% of complaints in the analyzed dataset.
+**Key Finding:** Debt collection accounted for approximately 62% of complaints in the analyzed dataset, while only 25.31% resulted in monetary or non-monetary relief.
 
-**Tools:** Python | Pandas | Matplotlib | Jupyter Notebook
+**Tools:** Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook | Power BI | Power Query | DAX
 
 [View Project](https://github.com/kelysdata/cfpb-complaints-analysis)
 
